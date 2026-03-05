@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yapay Zeka Destekli Etkinliklerle Kızlar STEM Alanlarına Yöneliyor</title>
+    <meta name="description"
+        content="Kırsal bölgelerdeki kız çocuklarının STEM alanlarına katılımını artırmayı hedefleyen Yapay Zeka destekli eğitim projesi.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand">
+                <div class="logo-icon"><img src="logo.jpg" alt="Logo"></div>
+                <div class="brand-text">
+                    <span class="title">Yapay Zeka Destekli Etkinliklerle Kızlar STEM Alanlarına Yöneliyor</span>
+                    <span class="slogan">Kırsaldan Geleceğe</span>
+                </div>
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-toggle" id="mobile-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hakkimizda" class="active" data-target="hakkimizda">Hakkımızda</a></li>
+                <li><a href="#egitim" data-target="egitim">Öğretim Materyalleri</a></li>
+                <li><a href="#egitmenler" data-target="egitmenler">Eğitmenler</a></li>
+                <li><a href="#galeri" data-target="galeri">Galeri</a></li>
+                <li><a href="#basvuru" class="btn btn-primary" data-target="basvuru">Başvuru</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- Hero Section (Visible only on Hakkımızda normally, but we keep it sticky or at top) -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <!-- Slider -->
+                <div class="slider-wrapper">
+                    <div class="slider" id="slider">
+                        <!-- Slides will be injected by JS -->
+                    </div>
+
+                    <div class="slider-controls">
+                        <button id="prev-btn" class="slider-nav"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button id="next-btn" class="slider-nav"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                    <div class="slider-dots" id="slider-dots"></div>
+                </div>
+
+                <!-- Announcements Panel -->
+                <aside class="announcements-panel">
+                    <div class="panel-header">
+                        <h3><i class="fa-solid fa-bell"></i> Güncel Duyurular</h3>
+                        <div class="pulse-indicator"></div>
+                    </div>
+                    <ul class="announcements-list">
+                        <li>
+                            <a href="https://www.instagram.com/p/DVecFy8ilkg/?img_index=1" style="display: block; color: inherit;">
+                                <span class="date">01 Mart 2026</span>
+                                <p><strong>Diyarbakır:</strong> İkinci "Yapay Zeka Destekli Öğretmen Eğitimi" başarıyla
+                                    tamamlandı.</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/p/DVeShZ0Cqxy/?img_index=1" style="display: block; color: inherit;">
+                                <span class="date">28 Şubat 2026</span>
+                                <p><strong>Şanlıurfa:</strong> İlk "Yapay Zeka Destekli STEM Öğretmen Eğitimi" başarıyla
+                                    tamamlandı.</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/p/DUofLn7ipH4/?img_index=1" style="display: block; color: inherit;">
+                            <span class="date">09-10 Şubat 2026</span>
+                            <p><strong>Erzurum:</strong> İhtiyaç analizi saha araştırmaları kapsamında öğretmen ve kız
+                                öğrencilerimizle buluştuk.</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/p/DUeBSG7CkNq/?img_index=1" style="display: block; color: inherit;">
+                            <span class="date">02-06 Şubat 2026</span>
+                            <p><strong>Diyarbakır ve Şanlıurfa:</strong>2-6 Şubat 2026 arasında projemizin ihtiyaç analizi saha çalışmasını gerçekleştirmek üzere Diyarbakır ve Şanlıurfa illerinde öğretmen ve kız öğrencileri ile beraberdik.</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/p/DSkS4QyCs0R/" style="display: block; color: inherit;">
+                            <span class="date">Proje Onayı</span>
+                            <p><strong>Kanada Konsolosluğu</strong> destekli projemiz onaylandı. Diyarbakır, Şanlıurfa,
+                                Gaziantep, Erzurum ve Trabzon'dayız!</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.instagram.com/p/DShxpkDCitD/?img_index=1" style="display: block; color: inherit;">
+                            <span class="date"></span>
+                            <p><strong>Visual Capitalist </strong>sitesinin haberine göre, Alfa jenerasyonunda da mühendislik erkek öğrenciler için popüler bir meslek. Kızlar için olamaz mı?</p>
+                            </a>
+                        </li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Dynamic Content Sections -->
+        <div class="container page-content">
+
+            <!-- Hakkımızda -->
+            <section id="hakkimizda" class="tab-content active">
+                <div class="section-header", style="margin-top: 100px;">
+                    <h2>Projemiz Hakkında</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="content-grid">
+                    <div class="text-card glass-panel">
+                        <h3><i class="fa-solid fa-bullseye icon-highlight"></i> Amaç</h3>
+                        <p>Kızlar için STEM-AI projesi, Türkiye'nin kırsal bölgelerinde Yapay Zekâ destekli öğretmen
+                            eğitimleri düzenleyerek, kız çocuklarının STEM (Fen, Teknoloji, Mühendislik, Matematik)
+                            alanlarına katılımını ve ilgisini artırmayı hedefliyoruz.</p>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="amacFoto.png"
+                            alt="Amaç Görsel" class="rounded-img shadow-lg">
+                    </div>
+
+                    <div class="image-card">
+                        <img src="https://instagram.fyei6-2.fna.fbcdn.net/v/t51.82787-15/641850761_17861448468608765_8388587458848981141_n.jpg?stp=dst-jpg_e35_p640x640_sh0.08_tt6&_nc_ht=instagram.fyei6-2.fna.fbcdn.net&_nc_cat=105&_nc_oc=Q6cZ2QGEccqboIjQ278rWOv7W_9WhpC_FKMiTQmeXjZ0frdTr3UzGoBQOaO8dy34yMst88w&_nc_ohc=MkcAlV18eEsQ7kNvwH-yJWR&_nc_gid=kFatsUJ6dLKRFCOajY2yNA&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_Afw-rDSW3LEOhltJaNnMPH4RviGE-5uS3sbwjeaLZVJARw&oe=69AEFC82&_nc_sid=8b3546"
+                            alt="Kapsam Görsel" class="rounded-img shadow-lg">
+                    </div>
+
+                    <div class="text-card glass-panel">
+                        <h3><i class="fa-solid fa-globe icon-highlight"></i> Kapsam</h3>
+                        <p>Kanada Konsolosluğu desteğiyle yürütülen projemiz; Diyarbakır, Şanlıurfa, Gaziantep, Erzurum
+                            ve Trabzon illerini kapsamaktadır. Saha araştırmaları ve atölye çalışmaları ile
+                            öğretmenlerimizin yapay zeka entegrasyonuna destek oluyoruz.</p>
+                    </div>
+
+                    <div class="text-card glass-panel full-width">
+                        <h3><i class="fa-solid fa-users icon-highlight"></i> Hedef Kitle</h3>
+                        <p>Özellikle kırsalda görev yapan Fen bilimleri/STEM öğretmenleri ve ortaokul-lise düzeyindeki
+                            kız çocukları. Onlara yeni nesil meslekleri tanıtmak ve STEM'de kendi potansiyellerini
+                            keşfetmelerini sağlamaktır.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Eğitim Programı -->
+            <section id="egitim" class="tab-content hidden">
+                <div class="section-header", style="margin-top: 100px;">
+                    <h2>Öğretim Materyalleri</h2>
+                    <div class="divider"></div>
+                    <p class="subtitle">12 haftalık yoğunlaştırılmış proje bazlı öğrenme deneyimi.</p>
+                </div>
+            </section>
+
+            <!-- Eğitmenler -->
+            <section id="egitmenler" class="tab-content hidden">
+                <div class="section-header", style="margin-top: 100px;">
+                    <h2>Uzman Kadromuz</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="instructor-grid">
+                    <div class="instructor-card glass-panel">
+                        <div class="avatar-wrapper">
+                            <img src="foKaratas.jpg"
+                                alt="Prof. Dr. Faik Özgür KARATAŞ">
+                        </div>
+                        <h4>Prof. Dr. Faik Özgür KARATAŞ</h4>
+                        <span class="role">Proje Yürütücüsü</span>
+                        <p>Trabzon Üniversitesi STEAM Eğitimi Anabilim Dalı.</p>
+                    </div>
+                    <div class="instructor-card glass-panel">
+                        <div class="avatar-wrapper">
+                            <img src="sevil_akaygun.jpg"
+                                alt="Prof. Dr. Sevil AKAYGÜN">
+                        </div>
+                        <h4>Prof. Dr. Sevil AKAYGÜN</h4>
+                        <span class="role">Araştırmacı</span>
+                        <p>Boğaziçi Üniversitesi Kimya Eğitimi Anabilim Dalı.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Galeri -->
+            <section id="galeri" class="tab-content hidden">
+                <div class="section-header", style="margin-top: 100px;">
+                    <h2>Galeri</h2>
+                    <div class="divider"></div>
+                </div>
+                <img src="galeri1.jpeg" alt="Galeri 1" style="width: 250px; height: auto; border-radius: 10px;">
+                <img src="galeri2.jpeg" alt="Galeri 2" style="width: 250px; height: auto; border-radius: 10px;">
+                <img src="galeri3.jpeg" alt="Galeri 3" style="width: 250px; height: auto; border-radius: 10px;">
+                <img src="galeri4.jpeg" alt="Galeri 4" style="width: 250px; height: auto; border-radius: 10px;">
+            </section>
+
+            <!-- Başvuru -->
+            <section id="basvuru" class="tab-content hidden">
+                <div class="section-header", style="margin-top: 100px;">
+                    <h2>Proje Kayıt Formu</h2>
+                    <div class="divider"></div>
+                </div>
+                <div style="text-align: center;">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSehxYRzX8kg3AOL4HYcE_BRN90C9jaUnrvPN7pC1ZfDjZxQtg/viewform">
+                        <img src="logo.jpg" alt="kizlar_icin_stem_ai" style="width: 200px; height: auto;">
+                    </a>
+                    <p>Proje kayıt formuna yukardaki görsele tıkalayarak ulaşabilirsiniz.</p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-info">
+                <h3>Kızlar İçin STEM-AI</h3>
+                <p>Türkiye'nin teknolojik geleceği için çalışıyoruz.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/kizlar_icin_stem_ai/" target="_blank" class="social-icon"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-logos">
+                <div class="logo-box pattern-bg">
+                    <i class="fa-solid fa-university logo-placeholder"></i>
+                    <span>T.C. Trabzon Üniversitesi</span>
+                </div>
+                <div class="logo-box pattern-bg">
+                    <i class="fa-solid fa-flask logo-placeholder"></i>
+                    <span>TÜBİTAK 4004</span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Kızlar İçin STEM-AI Projesi. Tüm hakları saklıdır. "Antigravity Altyapısı"</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
